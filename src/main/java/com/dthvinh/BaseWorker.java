@@ -1,12 +1,13 @@
 package com.dthvinh;
 
-import lombok.Getter;
 import org.quartz.CronScheduleBuilder;
 import org.quartz.Job;
 import org.quartz.JobBuilder;
 import org.quartz.JobDetail;
 import org.quartz.Trigger;
 import org.quartz.TriggerBuilder;
+
+import lombok.Getter;
 
 @Getter
 public class BaseWorker {
