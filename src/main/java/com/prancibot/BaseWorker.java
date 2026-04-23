@@ -1,4 +1,4 @@
-package com.dthvinh;
+package com.prancibot;
 
 import org.quartz.CronScheduleBuilder;
 import org.quartz.Job;

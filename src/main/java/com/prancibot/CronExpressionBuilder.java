@@ -1,6 +1,6 @@
-package com.dthvinh;
+package com.prancibot;
 
-import com.dthvinh.enums.PartType;
+import com.prancibot.enums.PartType;
 
 import java.util.Arrays;
 
@@ -19,14 +19,14 @@ public class CronExpressionBuilder {
     public CronExpressionBuilder every(int value, PartType type) {
         int index = type.getIndex();
         mustEmptyBeforeAssign(index, type);
-        expressionSegments[index] = "*/%s" .formatted(value);
+        expressionSegments[index] = "*/%s".formatted(value);
         return this;
     }
 
     public CronExpressionBuilder at(int value, PartType type) {
         int index = type.getIndex(); // FIXED (no ordinal)
         mustEmptyBeforeAssign(index, type);
-        expressionSegments[index] = "%s" .formatted(value);
+        expressionSegments[index] = "%s".formatted(value);
         return this;
     }
 
@@ -45,7 +45,7 @@ public class CronExpressionBuilder {
     private void mustEmptyBeforeAssign(int index, PartType type) {
         if (!expressionSegments[index].equals(DEFAULT)) {
             throw new IllegalArgumentException(
-                    "Cron expression at %s already assigned" .formatted(type.name())
+                    "Cron expression at %s already assigned".formatted(type.name())
             );
         }
     }

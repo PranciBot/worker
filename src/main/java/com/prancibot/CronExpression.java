@@ -1,4 +1,4 @@
-package com.dthvinh;
+package com.prancibot;
 
 public class CronExpression {
     public final String EXPRESSION_SEPARATOR = " ";

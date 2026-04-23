@@ -1,6 +1,6 @@
-package com.dthvinh;
+package com.prancibot;
 
-import com.dthvinh.enums.PartType;
+import com.prancibot.enums.PartType;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

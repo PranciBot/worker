@@ -1,4 +1,4 @@
-package com.dthvinh;
+package com.prancibot;
 
 import org.junit.jupiter.api.Test;
 import org.quartz.JobExecutionContext;

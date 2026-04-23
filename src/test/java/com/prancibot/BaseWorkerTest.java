@@ -1,4 +1,4 @@
-package com.dthvinh;
+package com.prancibot;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -13,13 +13,6 @@ public class BaseWorkerTest {
 
     private CronExpression expression;
     private String workerName;
-
-    public static class TestJob implements Job {
-        @Override
-        public void execute(JobExecutionContext context) throws JobExecutionException {
-            // Test job implementation
-        }
-    }
 
     @BeforeEach
     public void setup() {
@@ -90,5 +83,12 @@ public class BaseWorkerTest {
         BaseWorker worker = new BaseWorker(workerName, expression, TestJob.class);
 
         assertEquals(TestJob.class, worker.getDetail().getJobClass());
+    }
+
+    public static class TestJob implements Job {
+        @Override
+        public void execute(JobExecutionContext context) throws JobExecutionException {
+            // Test job implementation
+        }
     }
 }

@@ -1,4 +1,4 @@
-package com.dthvinh;
+package com.prancibot;
 
 import lombok.Getter;
 import lombok.Setter;
